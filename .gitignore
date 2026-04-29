@@ -19,7 +19,6 @@ ENV/
 
 # Environment variables
 .env
-.env.*
 
 # VSCode
 .vscode/
